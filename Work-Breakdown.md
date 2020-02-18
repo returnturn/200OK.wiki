@@ -15,7 +15,7 @@ _**Distribution of work for all parts of the project found below.**_
 |Yuanmao Zhu|**Frontend** <ul><li>Sign in </li><li>Sign up</li><li>UI Mochup</li>|
 |Yipu Chen|**Backend** <ul><li>Make posts</li><li>...</li><li>...</li>|
 |Tianxin Ma|**Frontend** <ul><li>Sign in / Sign up connect to Backend</li><li>Router control for each page</li><li>Frontend UI tests</li>|
-|Yuhang Ma|<ul><li>Home Page</li><li>UI Mockup</li><li>...</li>|
+|Yuhang Ma|**Frontend** <ul><li>Home Page</li><li>UI Mockup</li><li>...</li>|
 
 
 
