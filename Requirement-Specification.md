@@ -1,4 +1,5 @@
-**Provided below are given user stories. They are accompanied by a rationale which is presented through collaboration within our team.**_
+_**Provided below are given user stories. They are accompanied by a rationale which is presented through collaboration within our team.**_
+
 
 ***
 * **[Main Concepts](#main)**
