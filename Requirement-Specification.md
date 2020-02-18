@@ -51,7 +51,8 @@
 |**US 01.27**|As an author I should be able to browse the public posts of everyone.|
 |**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
 |**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
-<br/>
+
+
 |<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories|
 | --- | --- |
 |**US 02.01**|As a server admin, images can be hosted on my server.|
