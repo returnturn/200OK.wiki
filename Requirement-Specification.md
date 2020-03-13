@@ -54,8 +54,8 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
 
 
-|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories|
-| --- | --- |
+|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories| ---|
+| --- | --- | --- |
 |**US 02.01**|As a server admin, images can be hosted on my server.|
 |**US 02.02**|As a server admin, I want to host multiple authors on my server.|
 |**US 02.03**|As a server admin, I want to share or not share posts with users on other servers.|
