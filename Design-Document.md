@@ -36,7 +36,7 @@
 # Milestones
 
  ## Wireframes
-    
+    ![image](https://github.com/returnturn/200OK/blob/master/complement/man_page.png)
 
  ## Designs
     * In phase 1, we relied on Django views module to display font-end elements via Bootstrap.
