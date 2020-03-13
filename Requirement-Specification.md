@@ -21,38 +21,37 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 
 
 
-|<a id="author"></a>[Author](https://github.com/returnturn/200OK/wiki/Requirement-Specification/#author)|User Stories|
-| --- | --- |
-|**US 01.01**|As an author I want to make posts.|
-|**US 01.02**|As an author I want to edit posts.|
-|**US 01.03**|As an author, posts I create can link to images.|
-|**US 01.04**|As an author, posts I create be private to me.|
-|**US 01.05**|As an author, posts I create be private to another author.|
-|**US 01.06**|As an author, posts I create be private to my friends.|
-|**US 01.07**|As an author, posts I create be private to friends of friends.|
-|**US 01.08**|As an author, posts I create be private to only friends on my host.|
-|**US 01.09**|As an author, posts I create can be public.|
-|**US 01.10**|As an author, posts I make can be in simple plain text.|
-|**US 01.11**|As an author, posts I make can be in markdown (commonMark is good).|
-|**US 01.12**|As an author, I want a consistent identity per server.|
-|**US 01.13**|As an author, I want to pull in my github activity to my “stream”.|
-|**US 01.14**|As an author, I want to post posts to my “stream”.|
-|**US 01.15**|As an author, I want to delete my own posts.|
-|**US 01.16**|As an author, I want to befriend local authors.|
-|**US 01.17**|As an author, I want to befriend remote authors.|
-|**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
-|**US 01.19**|As an author, I want un-befriend local and remote authors.|
-|**US 01.20**|As an author, I want to be able to use my web-browser to manage my profile.|
-|**US 01.21**|As an author, I want to be able to use my web-browser to manage/author my posts.|
-|**US 01.22**|As an author, other authors cannot modify my data.|
-|**US 01.23**|As an author, I want to comment on posts that I can access.|
-|**US 01.24**|As an author, my server will know about my friends.|
-|**US 01.25**|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.|
-|**US 01.26**|As an author, I want to know if I have friend requests.|
-|**US 01.27**|As an author I should be able to browse the public posts of everyone.|
-|**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
-|**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
-
+|Status|<a id="author"></a>[Author](https://github.com/returnturn/200OK/wiki/Requirement-Specification/#author)|User Stories|
+| --- | --- | --- |
+|:heavy_check_mark: |**US 01.01**|As an author I want to make posts.|
+|:heavy_check_mark: |**US 01.02**|As an author I want to edit posts.|
+| |**US 01.03**|As an author, posts I create can link to images.|
+|:heavy_check_mark: |**US 01.04**|As an author, posts I create be private to me.|
+|:heavy_check_mark: |**US 01.05**|As an author, posts I create be private to another author.|
+|:heavy_check_mark: |**US 01.06**|As an author, posts I create be private to my friends.|
+|:heavy_check_mark: |**US 01.07**|As an author, posts I create be private to friends of friends.|
+|:heavy_check_mark: |**US 01.08**|As an author, posts I create be private to only friends on my host.|
+|:heavy_check_mark: |**US 01.09**|As an author, posts I create can be public.|
+|:heavy_check_mark: |**US 01.10**|As an author, posts I make can be in simple plain text.|
+| |**US 01.11**|As an author, posts I make can be in markdown (commonMark is good).|
+|:heavy_check_mark: |**US 01.12**|As an author, I want a consistent identity per server.|
+||**US 01.13**|As an author, I want to pull in my github activity to my “stream”.|
+| |**US 01.14**|As an author, I want to post posts to my “stream”.|
+|:heavy_check_mark: |**US 01.15**|As an author, I want to delete my own posts.|
+|:heavy_check_mark: |**US 01.16**|As an author, I want to befriend local authors.|
+|:heavy_check_mark: |**US 01.17**|As an author, I want to befriend remote authors.|
+| |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
+|:heavy_check_mark: |**US 01.19**|As an author, I want un-befriend local and remote authors.|
+|:heavy_check_mark: |**US 01.20**|As an author, I want to be able to use my web-browser to manage my profile.|
+|:heavy_check_mark: |**US 01.21**|As an author, I want to be able to use my web-browser to manage/author my posts.|
+|:heavy_check_mark: |**US 01.22**|As an author, other authors cannot modify my data.|
+|:heavy_check_mark: |**US 01.23**|As an author, I want to comment on posts that I can access.|
+|:heavy_check_mark: |**US 01.24**|As an author, my server will know about my friends.|
+|:heavy_check_mark: |**US 01.25**|As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend.|
+|:heavy_check_mark: |**US 01.26**|As an author, I want to know if I have friend requests.|
+|:heavy_check_mark: |**US 01.27**|As an author I should be able to browse the public posts of everyone.|
+|:heavy_check_mark: |**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
+|:heavy_check_mark: |**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
 
 |<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories| ---|
 | --- | --- | --- |
