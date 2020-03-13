@@ -18,9 +18,6 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |**UI**|<ul><li>The HTML/CSS/JS coated version user interface</li></ul>|
 |**FOAF**|<ul><li>Friend of a friend</li></ul>|
 
-
-
-
 |Status|<a id="author"></a>[Author](https://github.com/returnturn/200OK/wiki/Requirement-Specification/#author)|User Stories|
 | --- | --- | --- |
 |:heavy_check_mark: |**US 01.01**|As an author I want to make posts.|
@@ -36,10 +33,10 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 | |**US 01.11**|As an author, posts I make can be in markdown (commonMark is good).|
 |:heavy_check_mark: |**US 01.12**|As an author, I want a consistent identity per server.|
 ||**US 01.13**|As an author, I want to pull in my github activity to my “stream”.|
-| |**US 01.14**|As an author, I want to post posts to my “stream”.|
+| :heavy_check_mark:|**US 01.14**|As an author, I want to post posts to my “stream”.|
 |:heavy_check_mark: |**US 01.15**|As an author, I want to delete my own posts.|
 |:heavy_check_mark: |**US 01.16**|As an author, I want to befriend local authors.|
-|:heavy_check_mark: |**US 01.17**|As an author, I want to befriend remote authors.|
+| |**US 01.17**|As an author, I want to befriend remote authors.|
 | |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
 |:heavy_check_mark: |**US 01.19**|As an author, I want un-befriend local and remote authors.|
 |:heavy_check_mark: |**US 01.20**|As an author, I want to be able to use my web-browser to manage my profile.|
@@ -53,18 +50,20 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
 |:heavy_check_mark: |**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
 
-|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories| ---|
+
+|Status|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories|
 | --- | --- | --- |
-|**US 02.01**|As a server admin, images can be hosted on my server.|
-|**US 02.02**|As a server admin, I want to host multiple authors on my server.|
-|**US 02.03**|As a server admin, I want to share or not share posts with users on other servers.|
-|**US 02.04**|As a server admin, I want to share or not share images with users on other servers.|
-|**US 02.05**|As a server admin, I want to be able add, modify, and remove authors.|
-|**US 02.06**|As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server.|
-|**US 02.07**|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.|
-|**US 02.08**|As a server admin, I want a restful interface for most operations.|
-|**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
-|**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
-|**US 02.11**|As a server admin, I can limit nodes connecting to me via authentication.|
-|**US 02.12**|As a server admin, node to node connections can be authenticated with HTTP Basic Auth.|
-|**US 02.13**|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|
+||**US 02.01**|As a server admin, images can be hosted on my server.|
+|:heavy_check_mark: |**US 02.02**|As a server admin, I want to host multiple authors on my server.|
+||**US 02.03**|As a server admin, I want to share or not share posts with users on other servers.|
+||**US 02.04**|As a server admin, I want to share or not share images with users on other servers.|
+|:heavy_check_mark: |**US 02.05**|As a server admin, I want to be able add, modify, and remove authors.|
+||**US 02.06**|As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server.|
+||**US 02.07**|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.|
+||**US 02.08**|As a server admin, I want a restful interface for most operations.|
+||**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
+||**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
+||**US 02.11**|As a server admin, I can limit nodes connecting to me via authentication.|
+||**US 02.12**|As a server admin, node to node connections can be authenticated with HTTP Basic Auth.|
+| |**US 02.13**|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|
+
