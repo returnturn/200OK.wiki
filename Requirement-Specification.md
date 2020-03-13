@@ -23,7 +23,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 
 |<a id="author"></a>[Author](https://github.com/returnturn/200OK/wiki/Requirement-Specification/#author)|User Stories|
 | --- | --- |
-|**US 01.01**|As an author I want to make posts.|
+|[X] **US 01.01**|As an author I want to make posts.|
 |**US 01.02**|As an author I want to edit posts.|
 |**US 01.03**|As an author, posts I create can link to images.|
 |**US 01.04**|As an author, posts I create be private to me.|
