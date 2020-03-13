@@ -15,6 +15,7 @@
 * Phase 3 - Consistent, Well tested and Works well Distributed Social Networking Website
 
 # Site map
+![image](https://github.com/returnturn/200OK/blob/master/complement/sitemap.png)
 
 # Functionality
   ## Author
