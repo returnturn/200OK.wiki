@@ -18,11 +18,15 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |**UI**|<ul><li>The HTML/CSS/JS coated version user interface</li></ul>|
 |**FOAF**|<ul><li>Friend of a friend</li></ul>|
 
+:heavy_check_mark:  :Done
+:o: : In Process
+:x: : Not Done 
+
 |Status|<a id="author"></a>[Author](https://github.com/returnturn/200OK/wiki/Requirement-Specification/#author)|User Stories|
 | --- | --- | --- |
 |:heavy_check_mark: |**US 01.01**|As an author I want to make posts.|
 |:heavy_check_mark: |**US 01.02**|As an author I want to edit posts.|
-|:x: |**US 01.03**|As an author, posts I create can link to images.|
+|:o:|**US 01.03**|As an author, posts I create can link to images.|
 |:heavy_check_mark: |**US 01.04**|As an author, posts I create be private to me.|
 |:x:|**US 01.05**|As an author, posts I create be private to another author.|
 |:heavy_check_mark: |**US 01.06**|As an author, posts I create be private to my friends.|
@@ -30,14 +34,14 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.08**|As an author, posts I create be private to only friends on my host.|
 |:heavy_check_mark: |**US 01.09**|As an author, posts I create can be public.|
 |:heavy_check_mark: |**US 01.10**|As an author, posts I make can be in simple plain text.|
-|:x: |**US 01.11**|As an author, posts I make can be in markdown (commonMark is good).|
+|:o: |**US 01.11**|As an author, posts I make can be in markdown (commonMark is good).|
 |:heavy_check_mark: |**US 01.12**|As an author, I want a consistent identity per server.|
 |:x:|**US 01.13**|As an author, I want to pull in my github activity to my “stream”.|
 | :heavy_check_mark:|**US 01.14**|As an author, I want to post posts to my “stream”.|
 |:heavy_check_mark: |**US 01.15**|As an author, I want to delete my own posts.|
 |:heavy_check_mark: |**US 01.16**|As an author, I want to befriend local authors.|
 |:x: |**US 01.17**|As an author, I want to befriend remote authors.|
-|:x: |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
+|:o: |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
 |:heavy_check_mark: |**US 01.19**|As an author, I want un-befriend local and remote authors.|
 |:heavy_check_mark: |**US 01.20**|As an author, I want to be able to use my web-browser to manage my profile.|
 |:heavy_check_mark: |**US 01.21**|As an author, I want to be able to use my web-browser to manage/author my posts.|
@@ -48,7 +52,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.26**|As an author, I want to know if I have friend requests.|
 |:heavy_check_mark: |**US 01.27**|As an author I should be able to browse the public posts of everyone.|
 |:heavy_check_mark: |**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
-| :x:|**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
+|:o:|**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
 
 
 |Status|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories|
