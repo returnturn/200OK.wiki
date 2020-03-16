@@ -24,7 +24,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.02**|As an author I want to edit posts.|
 | |**US 01.03**|As an author, posts I create can link to images.|
 |:heavy_check_mark: |**US 01.04**|As an author, posts I create be private to me.|
-|:heavy_check_mark: |**US 01.05**|As an author, posts I create be private to another author.|
+||**US 01.05**|As an author, posts I create be private to another author.|
 |:heavy_check_mark: |**US 01.06**|As an author, posts I create be private to my friends.|
 |:heavy_check_mark: |**US 01.07**|As an author, posts I create be private to friends of friends.|
 |:heavy_check_mark: |**US 01.08**|As an author, posts I create be private to only friends on my host.|
@@ -48,7 +48,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.26**|As an author, I want to know if I have friend requests.|
 |:heavy_check_mark: |**US 01.27**|As an author I should be able to browse the public posts of everyone.|
 |:heavy_check_mark: |**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
-|:heavy_check_mark: |**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
+| |**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
 
 
 |Status|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories|
@@ -60,10 +60,10 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 02.05**|As a server admin, I want to be able add, modify, and remove authors.|
 ||**US 02.06**|As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server.|
 ||**US 02.07**|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.|
-||**US 02.08**|As a server admin, I want a restful interface for most operations.|
-||**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
-||**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
-||**US 02.11**|As a server admin, I can limit nodes connecting to me via authentication.|
-||**US 02.12**|As a server admin, node to node connections can be authenticated with HTTP Basic Auth.|
-| |**US 02.13**|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|
+|:o:|**US 02.08**|As a server admin, I want a restful interface for most operations.|
+|:o:|**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
+|:o:|**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
+|:o:|**US 02.11**|As a server admin, I can limit nodes connecting to me via authentication.|
+|:o:|**US 02.12**|As a server admin, node to node connections can be authenticated with HTTP Basic Auth.|
+|:interrobang: |**US 02.13**|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|
 
