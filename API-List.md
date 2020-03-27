@@ -11,7 +11,7 @@
 ***
 
 # **API Details**
-* <a id="posts"></a>[/service/posts](https://github.com/returnturn/200OK/wiki/API-List/#posts)
+* **<a id="posts"></a>[/service/posts](https://github.com/returnturn/200OK/wiki/API-List/#posts)**
     * **Description:** Get all public posts on our server using a node account.
     * **Method:** GET
     * **Body:** None
@@ -67,7 +67,7 @@
             }
         ]
     }
-* <a id="single-post"></a>[/service/posts/{str:post_id}](https://github.com/returnturn/200OK/wiki/API-List/#single-post)
+* **<a id="single-post"></a>[/service/posts/{str:post_id}](https://github.com/returnturn/200OK/wiki/API-List/#single-post)**
     * **Description:** Get single public post on our server using a node account.
     * **Method:** GET
     * **Body:** None
@@ -117,7 +117,7 @@
             "visibleTo": []
         }
     }
-* <a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#comments)
+* **<a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#comments)**
     * **<a id='get-comments'></a>[Get commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#get-comments)**
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
@@ -178,7 +178,7 @@
         "success": true,
         "message": "Comment Added"
     }
-* <a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#friendrequest)
+* **<a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#friendrequest)**
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
     * **Body:**     
