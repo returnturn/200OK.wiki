@@ -118,7 +118,7 @@
         }
     }
 * <a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#comments)
-    * **[Get commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#get-comments)**
+    * **<a id='get-comments'></a>[Get commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#get-comments)**
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
     * **Body:** None
@@ -148,7 +148,7 @@
         ]
     }
     ```
-    * **[Post commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#post-comments)**
+    * **<a id='post-comments'></a>[Post commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#post-comments)**
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** POST
     * **Body:** None
