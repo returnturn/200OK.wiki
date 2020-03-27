@@ -5,8 +5,8 @@
 2. **[/service/posts/{str:post_id}](#single-post)**
     * **Notice: currently it only retrieve the public single post**
 3. **[/service/posts/{str:post_id}/comments](#comments)**
-    <br/>3.1 **[Get commets of single post](#get-comments)**
-    <br/>3.2 **[Post commets of single post](#post-comments)**
+    3.1 **[Get commets of single post](#get-comments)**
+    3.2 **[Post commets of single post](#post-comments)**
 5. **[/service/friendrequest](#friendrequest)**
 ***
 
@@ -149,11 +149,35 @@
     }
     ```
     * **<a id='post-comments'></a>[Post commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#post-comments)**
-    * **Description:** Get comments of single public post on our server using a node account.
+    * **Description:** Get comments of single public post on our server using a node account. Then get response JSON file tells the comment has been added.
     * **Method:** POST
-    * **Body:** None
-    * **Response:** A JSON file containing all comments for a single public posts on our server. Comment author information included. 
+    * **Body:** 
+    ```
+    {
+        "query": "addComment",
+        "post":"http://127.0.0.1:5000/posts/6ca01532-cb23-4c9a-afde-6b5b3a8a2d06",
+        "comment":{
+            "author":{
+            "id":"http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf",
+            "host":"http://127.0.0.1:5454/",
+            "displayName":"Yipu1_coolest",
+            "url":"http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
+            },
+        "comment":"a new comment",
+        "contentType":"text/plain",
+        "published":"2029-03-27T13:07:04+00:00",
+        "id":"de305d54-75b4-431b-adb2-eb6b9e546013"
+        }
+    }
+    ```
+    * **Response:** Post a JSON body containing comments to post on our server.
     * **Example Response:** 
+    ```
+    {
+        "query": "addComment",
+        "success": true,
+        "message": "Comment Added"
+    }
 * <a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#friendrequest)
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
@@ -168,15 +192,15 @@
               "url":"http://127.0.0.1:5000/author/43fffb25-b2e4-4980-a10b-dce847cfdc9a"
          },
          "friend": {
-         "id":"d90eabf4-78ad-48dd-acb1-55e66470ddaf",
-         "host":"http://127.0.0.1:8000/",
-         "displayName":"Yipu1_coolest",
-         "url":"http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
+             "id":"d90eabf4-78ad-48dd-acb1-55e66470ddaf",
+             "host":"http://127.0.0.1:8000/",
+             "displayName":"Yipu1_coolest",
+             "url":"http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
          }
     }
     ```
 
-    * **Response:** 
+    * **Response:** Post a JSON body containing author(myself) and friend(target) information to our server. Then get a JSON file that contains friendship.
     * **Example Response:** 
     ```
     {
