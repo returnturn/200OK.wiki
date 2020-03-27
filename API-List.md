@@ -4,7 +4,9 @@
 1. **[/service/posts](#posts)**
 2. **[/service/posts/{str:post_id}](#single-post)**
     * **Notice: currently it only retrieve the public single post**
-4. **[/service/posts/{str:post_id}/comments](#comments)**
+3. **[/service/posts/{str:post_id}/comments](#comments)**
+    3.1 **[Get commets of single post](#get-comments)**
+    3.2 **[Post commets of single post](#post-comments)**
 5. **[/service/friendrequest](#friendrequest)**
 ***
 
@@ -65,7 +67,7 @@
             }
         ]
     }
-* <a id="single-post"></a>[/service/posts/{str:post_id}](https://github.com/returnturn/200OK/wiki/API-List/#posts)
+* <a id="single-post"></a>[/service/posts/{str:post_id}](https://github.com/returnturn/200OK/wiki/API-List/#single-post)
     * **Description:** Get single public post on our server using a node account.
     * **Method:** GET
     * **Body:** None
@@ -115,11 +117,12 @@
             "visibleTo": []
         }
     }
-* <a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#posts)
+* <a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#comments)
+    * **[Get commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#get-comments)**
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
     * **Body:** None
-    * **Response:** A JSON file containing all comments of a single public posts on our server. Comment author information included. 
+    * **Response:** A JSON file containing all comments for a single public posts on our server. Comment author information included. 
     * **Example Response:** 
     ```
     {
@@ -144,7 +147,14 @@
             }
         ]
     }
-* <a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#posts)
+    ```
+    * **[Post commets of single post](https://github.com/returnturn/200OK/wiki/API-List/#post-comments)**
+    * **Description:** Get comments of single public post on our server using a node account.
+    * **Method:** POST
+    * **Body:** None
+    * **Response:** A JSON file containing all comments for a single public posts on our server. Comment author information included. 
+    * **Example Response:** 
+* <a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#friendrequest)
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
     * **Body:**     
@@ -177,4 +187,5 @@
             "http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
         ]
     }
+
 ***
