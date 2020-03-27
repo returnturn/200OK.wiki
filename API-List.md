@@ -13,7 +13,7 @@
     * **Description:** Get all public posts on our server using a node account.
     * **Method:** GET
     * **Body:** None
-    * **Response:** JSON containing all public posts on our node (non-paginated for now).
+    * **Response:** A JSON file containing all public posts on our server. Post author information and comments on post included. Pagination not implemented.
     * **Example Response:** 
     ```
     {
