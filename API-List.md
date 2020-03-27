@@ -5,8 +5,8 @@
 2. **[/service/posts/{str:post_id}](#single-post)**
     * **Notice: currently it only retrieve the public single post**
 3. **[/service/posts/{str:post_id}/comments](#comments)**
-    <br/>3.1 **[Get commets of single post](#get-comments)**
-    <br/>3.2 **[Post commets of single post](#post-comments)**
+    * **[Get commets of single post](#get-comments)**
+    * **[Post commets of single post](#post-comments)**
 5. **[/service/friendrequest](#friendrequest)**
 ***
 
