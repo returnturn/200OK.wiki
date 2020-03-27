@@ -119,7 +119,7 @@
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** GET
     * **Body:** None
-    * **Response:** A JSON file containing all comments for a single public posts on our server. Comment author information included. 
+    * **Response:** A JSON file containing all comments of a single public posts on our server. Comment author information included. 
     * **Example Response:** 
     ```
     {
