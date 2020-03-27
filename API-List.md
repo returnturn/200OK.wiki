@@ -73,29 +73,46 @@
     * **Example Response:** 
     ```
     {
-        "title": "A Friends Only Post 2",
-        "source": "",
-        "origin": "",
-        "contentType": "text",
-        "content": "asdfa",
-        "author": {
-            "displayName": "yipu3forFriends",
-            "date_joined": "2020-03-19",
-            "last_login": "2020-03-19",
-            "bio": "This guy is too lazy to write a bio...",
-            "github": "",
-            "host": "127.0.0.1:8000",
-            "url": "",
-            "avatar": "/media/avatar/default-avatar.png"
-        },
-        "categories": "",
-        "published": "2020-03-19T07:17:25.308203Z",
-        "id": "443514d7-07d6-4d45-b3e2-b40e73c79477",
-        "visibility": "PUBLIC",
-        "unlisted": false,
-        "comments": {
-            "count": 0,
-            "comments": []
+        "query": "posts",
+        "post": {
+            "title": "I need friends!!",
+            "source": "",
+            "origin": "http://127.0.0.1:5000//posts/6ca01532-cb23-4c9a-afde-6b5b3a8a2d06/",
+            "description": "No description",
+            "contentType": "text/plain",
+            "content": "let's be friends!!!",
+            "author": {
+                "id": "http://127.0.0.1:5000//author/43fffb25-b2e4-4980-a10b-dce847cfdc9a/",
+                "displayName": "Yipu1_5000",
+                "github": "",
+                "host": "http://127.0.0.1:5000/",
+                "url": "http://127.0.0.1:5000//author/43fffb25-b2e4-4980-a10b-dce847cfdc9a/"
+            },
+            "categories": [],
+            "published": "2020-03-27T11:43:29.261371Z",
+            "id": "6ca01532-cb23-4c9a-afde-6b5b3a8a2d06",
+            "visibility": "PUBLIC",
+            "unlisted": false,
+            "count": 1,
+            "size": 20,
+            "previous": "Not implemented.",
+            "next": "Not implemented.",
+            "comments": [
+                {
+                    "author": {
+                        "id": "http://127.0.0.1:8000//author/d90eabf4-78ad-48dd-acb1-55e66470ddaf/",
+                        "displayName": "Yipu1_coolest",
+                        "github": "",
+                        "host": "http://127.0.0.1:8000/",
+                        "url": "http://127.0.0.1:8000//author/d90eabf4-78ad-48dd-acb1-55e66470ddaf/"
+                    },
+                    "comment": "ok",
+                    "contentType": "text/plain",
+                    "published": "2020-03-27T11:43:44.117874Z",
+                    "id": "cee0f41d-c6f1-4dd9-869a-7fc59ca6887b"
+                }
+            ],
+            "visibleTo": []
         }
     }
 * <a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#posts)
@@ -160,6 +177,4 @@
             "http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
         ]
     }
-
-
 ***
