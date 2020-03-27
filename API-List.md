@@ -130,9 +130,7 @@
 * <a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#posts)
     * **Description:** Get comments of single public post on our server using a node account.
     * **Method:** POST
-    * **Body:** None
-    * **Response:** 
-    * **Example Response:** 
+    * **Body:** 
     ```
     {
         "query":"friendrequest",
@@ -149,5 +147,8 @@
               "url":"http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
          }
     }
+    * **Response:** 
+    * **Example Response:** 
+
 
 ***
