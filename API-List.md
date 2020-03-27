@@ -64,7 +64,7 @@
             "visibleTo": []
         }
     ]
-    }
+}
 * <a id="single-post"></a>[/service/posts/{str:post_id}](https://github.com/returnturn/200OK/wiki/API-List/#posts)
 * <a id="comments"></a>[/service/posts/{str:post_id}/comments](https://github.com/returnturn/200OK/wiki/API-List/#posts)
 * <a id="friendrequest"></a>[/service/friendrequest](https://github.com/returnturn/200OK/wiki/API-List/#posts)
