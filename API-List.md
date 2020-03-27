@@ -147,8 +147,18 @@
               "url":"http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
          }
     }
+
     * **Response:** 
-    * **Example Response:** 
+    * **Example Response:**
+    ```
+    {
+        "query": "friends",
+        "success": true,
+        "authors": [
+            "http://127.0.0.1:5000/author/43fffb25-b2e4-4980-a10b-dce847cfdc9a",
+            "http://127.0.0.1:8000/author/d90eabf4-78ad-48dd-acb1-55e66470ddaf"
+         ]
+    }
 
 
 ***
