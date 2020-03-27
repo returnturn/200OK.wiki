@@ -21,14 +21,14 @@ _**Distribution of work for all parts of the project found below.**_
 
 ## <a id="2"></a>[Part 2]()
 
-
 |Member|Tasks|
 |---|---|
-|Leo Hong||
-|Yuanmao Zhu||
-|Yipu Chen||
-|Tianxin Ma||
-|Yuhang Ma||
+|Leo Hong|<ul><li>Testing</li><li>Permission</li>|
+|Yuanmao Zhu|<ul><li>Beautify webpages</li><li>Remote comment</li><li>Mutual friend</li><li>API testing</li>|
+|Yipu Chen|<ul><li>API optimizing</li><li>Remote Post</li><li>Remote befriend</li>|
+|Tianxin Ma|<ul><li>Pass data between backend and frontend</li><li>Router control for each page</li>|
+|Yuhang Ma|<ul><li>Image uploading</li><li>Testing</li><li>|
+
 
 
 ## <a id="3"></a>[Part 3]()
