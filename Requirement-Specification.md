@@ -64,10 +64,10 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 02.05**|As a server admin, I want to be able add, modify, and remove authors.|
 |:x:|**US 02.06**|As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server.|
 |:x:|**US 02.07**|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.|
-|:o:|**US 02.08**|As a server admin, I want a restful interface for most operations.|
-|:o:|**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
-|:o:|**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
-|:o:|**US 02.11**|As a server admin, I can limit nodes connecting to me via authentication.|
-|:o:|**US 02.12**|As a server admin, node to node connections can be authenticated with HTTP Basic Auth.|
-|:interrobang: |**US 02.13**|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|
+|:heavy_check_mark: |**US 02.08**|As a server admin, I want a restful interface for most operations.|
+|:heavy_check_mark: |**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
+|:heavy_check_mark: |**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
+|:heavy_check_mark: |**US 02.11**|As a server admin, I can limit nodes connecting to me via authentication.|
+|:heavy_check_mark: |**US 02.12**|As a server admin, node to node connections can be authenticated with HTTP Basic Auth.|
+|:heavy_check_mark:  |**US 02.13**|As a server admin, I can disable the node to node interfaces for connections that are not authenticated!|
 
