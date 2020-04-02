@@ -40,7 +40,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 | :heavy_check_mark:|**US 01.14**|As an author, I want to post posts to my “stream”.|
 |:heavy_check_mark: |**US 01.15**|As an author, I want to delete my own posts.|
 |:heavy_check_mark: |**US 01.16**|As an author, I want to befriend local authors.|
-|:x: |**US 01.17**|As an author, I want to befriend remote authors.|
+|:heavy_check_mark: |**US 01.17**|As an author, I want to befriend remote authors.|
 |:heavy_check_mark: |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
 |:heavy_check_mark: |**US 01.19**|As an author, I want un-befriend local and remote authors.|
 |:heavy_check_mark: |**US 01.20**|As an author, I want to be able to use my web-browser to manage my profile.|
@@ -52,18 +52,18 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.26**|As an author, I want to know if I have friend requests.|
 |:heavy_check_mark: |**US 01.27**|As an author I should be able to browse the public posts of everyone.|
 |:heavy_check_mark: |**US 01.28**|As an author I should be able to browse the posts of others depending on my status.|
-|:o:|**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
+|:heavy_check_mark:|**US 01.29**|As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images).|
 
 
 |Status|<a id="admin"></a>[Server Admin](https://github.com/returnturn/200OK/wiki/Requirement-Specification/_edit#admin)|User Stories|
 | --- | --- | --- |
-|:x:|**US 02.01**|As a server admin, images can be hosted on my server.|
+|:heavy_check_mark:|**US 02.01**|As a server admin, images can be hosted on my server.|
 |:heavy_check_mark: |**US 02.02**|As a server admin, I want to host multiple authors on my server.|
-|:x:|**US 02.03**|As a server admin, I want to share or not share posts with users on other servers.|
-|:x:|**US 02.04**|As a server admin, I want to share or not share images with users on other servers.|
+|:heavy_check_mark:|**US 02.03**|As a server admin, I want to share or not share posts with users on other servers.|
+|:heavy_check_mark:|**US 02.04**|As a server admin, I want to share or not share images with users on other servers.|
 |:heavy_check_mark: |**US 02.05**|As a server admin, I want to be able add, modify, and remove authors.|
-|:x:|**US 02.06**|As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server.|
-|:x:|**US 02.07**|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.|
+|:heavy_check_mark:|**US 02.06**|As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server.|
+|:heavy_check_mark:|**US 02.07**|As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.|
 |:heavy_check_mark: |**US 02.08**|As a server admin, I want a restful interface for most operations.|
 |:heavy_check_mark: |**US 02.09**|As a server admin, I want to be able to add nodes to share with.|
 |:heavy_check_mark: |**US 02.10**|As a server admin, I want to be able to remove nodes and stop sharing with them.|
