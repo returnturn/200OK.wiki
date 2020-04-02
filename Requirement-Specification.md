@@ -36,7 +36,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.10**|As an author, posts I make can be in simple plain text.|
 |:o: |**US 01.11**|As an author, posts I make can be in markdown (commonMark is good).|
 |:heavy_check_mark: |**US 01.12**|As an author, I want a consistent identity per server.|
-|:x:|**US 01.13**|As an author, I want to pull in my github activity to my “stream”.|
+|:o:|**US 01.13**|As an author, I want to pull in my github activity to my “stream”.|
 | :heavy_check_mark:|**US 01.14**|As an author, I want to post posts to my “stream”.|
 |:heavy_check_mark: |**US 01.15**|As an author, I want to delete my own posts.|
 |:heavy_check_mark: |**US 01.16**|As an author, I want to befriend local authors.|
