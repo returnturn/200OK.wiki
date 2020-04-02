@@ -26,9 +26,9 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 | --- | --- | --- |
 |:heavy_check_mark: |**US 01.01**|As an author I want to make posts.|
 |:heavy_check_mark: |**US 01.02**|As an author I want to edit posts.|
-|:o:|**US 01.03**|As an author, posts I create can link to images.|
+|:heavy_check_mark:|**US 01.03**|As an author, posts I create can link to images.|
 |:heavy_check_mark: |**US 01.04**|As an author, posts I create be private to me.|
-|:x:|**US 01.05**|As an author, posts I create be private to another author.|
+|:heavy_check_mark:|**US 01.05**|As an author, posts I create be private to another author.|
 |:heavy_check_mark: |**US 01.06**|As an author, posts I create be private to my friends.|
 |:heavy_check_mark: |**US 01.07**|As an author, posts I create be private to friends of friends.|
 |:heavy_check_mark: |**US 01.08**|As an author, posts I create be private to only friends on my host.|
@@ -41,7 +41,7 @@ _**Provided below are given user stories. They are accompanied by a rationale wh
 |:heavy_check_mark: |**US 01.15**|As an author, I want to delete my own posts.|
 |:heavy_check_mark: |**US 01.16**|As an author, I want to befriend local authors.|
 |:x: |**US 01.17**|As an author, I want to befriend remote authors.|
-|:o: |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
+|:heavy_check_mark: |**US 01.18**|As an author, I want to feel safe about sharing images and posts with my friends – images should not publicly accessible without authentication.|
 |:heavy_check_mark: |**US 01.19**|As an author, I want un-befriend local and remote authors.|
 |:heavy_check_mark: |**US 01.20**|As an author, I want to be able to use my web-browser to manage my profile.|
 |:heavy_check_mark: |**US 01.21**|As an author, I want to be able to use my web-browser to manage/author my posts.|
